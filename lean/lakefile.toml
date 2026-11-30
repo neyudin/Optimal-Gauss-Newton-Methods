@@ -1,0 +1,29 @@
+name = "GaussNewtonJMLR"
+version = "1.0.0"
+defaultTargets = ["GaussNewtonJMLR"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "7a751b750301cb7ae12b59be70b5fb38b0e2d39a"
+
+[[lean_lib]]
+name = "GaussNewtonJMLR"
+roots = ["AffineSystems", "CGIterates", "CGModel", "CGRate", "ConvexChebyshev", "ConvexComposite", "ConvexExamples", "ConvexExecution", "ConvexGeometry", "ConvexInnerLower", "ConvexModels", "ConvexQuadratic", "ConvexRestarts", "ConvexSmoothLower", "ConvexSubproblem", "Experiments", "GaussNewtonJMLR", "GaussNewtonNondegenerate", "GaussNewtonStationarity", "GolubKahan", "Implementation", "Krylov", "LocalExamples", "LowerBlocks", "LowerChain", "LowerElbow", "LowerFloor", "LowerLift", "LowerNDScalar", "LowerProperties", "LowerScalar", "LowerScaling", "LowerSmooth", "LowerSpan", "NetworkExperiment", "Newton", "NewtonBoundary", "OperationCounts", "Oscillator", "OscillatorCondition", "Pseudoinverse", "Secular", "SecularLimits", "SecularModel", "SecularRoot", "Sketch", "SpectralStep", "UpperBacktracking", "UpperCurve", "UpperInexact", "UpperModels", "UpperPhases", "UpperRates", "UpperRun", "UpperSolvable", "YueBlocks", "YueLower", "YuePL"]
+
+[[lean_lib]]
+name = "PaperLongTails"
+srcDir = "longtails"
+globs = ["LongTails.+"]
+
+# Declare the four upstream modules separately so Lake uses their fetched sources.
+[[lean_lib]]
+name = "LongTailsUpstream"
+srcDir = ".lake/longtails"
+roots = [
+  "LongTails.Proofs.CompositeProx",
+  "LongTails.Proofs.Execution",
+  "LongTails.Proofs.NearZeroSumCalculus",
+  "LongTails.Template",
+]

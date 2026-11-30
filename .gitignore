@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local reproduction and Lean build products
+/outputs/
+/lean/.lake/
+.DS_Store
+._*
