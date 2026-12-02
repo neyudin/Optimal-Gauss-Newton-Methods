@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use the code, data, or proofs in this repository, please cite the preprint."
+type: software
+title: "Optimal Gauss-Newton Methods"
+authors:
+  - family-names: Yudin
+    given-names: Nikita
+abstract: "Lean 4 proofs of upper and lower complexity bounds for Gauss-Newton methods, with reproducible Python experiments on systems of nonlinear equations."
+repository-code: "https://github.com/neyudin/Optimal-Gauss-Newton-Methods"
+license: MIT
+preferred-citation:
+  type: generic
+  title: "Optimal Gauss-Newton Methods: Lower Complexity Bounds and Matching Algorithms for Nonlinear Systems"
+  authors:
+    - family-names: Yudin
+      given-names: Nikita
+    - family-names: Gasnikov
+      given-names: Alexander
+  year: 2026
+  database: arXiv
+  number: "2612.00355"
+  url: "https://arxiv.org/abs/2612.00355"

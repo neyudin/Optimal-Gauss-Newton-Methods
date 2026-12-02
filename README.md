@@ -1,5 +1,7 @@
 # Optimal Gauss-Newton Methods
 
+[![arXiv:2612.00355](https://img.shields.io/badge/arXiv-2612.00355-b31b1b)](https://arxiv.org/abs/2612.00355)
+
 This repository accompanies *Optimal Gauss-Newton Methods: Lower Complexity Bounds and Matching Algorithms for Nonlinear Systems* by Nikita Yudin and Alexander Gasnikov. Section 8 and Appendix F describe the experiments. Appendix G explains the scope of the formal verification.
 
 ## Reproduce the experiments
@@ -115,3 +117,20 @@ git -C ../ToughAIPaperReviewer checkout --detach 04adaedb1e4279763af529e9054e1ec
 ```
 
 Use an agent system with web access and the ability to launch subagents. Give it the paper PDF and point it to `meta_agent.md` in the reviewer checkout, with the accompanying `agents/` and `rules/` directories accessible. Provide the manuscript sources, code, and data if the review requires them. Choose a report directory outside this repository. [ToughAIPaperReviewer instructions](https://github.com/iamalexkorotin/ToughAIPaperReviewer/blob/04adaedb1e4279763af529e9054e1eceb86c35c0/README.md).
+
+## Citation
+
+If you use the code, data, or proofs in this repository, please cite the preprint.
+
+```bibtex
+@misc{yudin2026optimalgaussnewtonmethodslower,
+  author = {Yudin, Nikita and Gasnikov, Alexander},
+  title = {Optimal {Gauss-Newton} Methods: Lower Complexity Bounds and Matching Algorithms for Nonlinear Systems},
+  year = {2026},
+  eprint = {2612.00355},
+  archivePrefix = {arXiv},
+  primaryClass = {math.OC},
+  howpublished = {arXiv:2612.00355 [math.OC]},
+  url = {https://arxiv.org/abs/2612.00355},
+}
+```
